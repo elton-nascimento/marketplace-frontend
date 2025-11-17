@@ -106,10 +106,6 @@ Senha: 123456
 
 ✅ Navegação touch friendly
 
-🌐 Deploy
-URL de Produção: [inserir-link-vercel]
-
-Plataforma: Vercel
 
 🔧 Scripts Disponíveis
 bash
